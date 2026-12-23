@@ -1,0 +1,14 @@
+{
+  "name": "earth-harvest-secure",
+  "version": "1.0.0",
+  "description": "Secure, full-stack Earth & Harvest organic D2C storefront with unified user/admin login, server-side SQLite database, RBAC, CSRF/CSP hardening, and payment gateway.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "create-admin": "node scripts/create-admin.js"
+  },
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "license": "MIT"
+}
